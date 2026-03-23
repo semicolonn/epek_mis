@@ -1,0 +1,4 @@
+color: darkblue- darkred-white
+logo: 
+font website
+student waiting list

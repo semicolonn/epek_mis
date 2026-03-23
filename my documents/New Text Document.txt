@@ -1,0 +1,49 @@
+       //get the document ID
+        int documentID = 0;
+        switch (documentType) {
+            case "تکمیل":
+                documentID = 1;
+                break;
+            case "ناتکمیل":
+                documentID = 2;
+                break;
+            case "ندارد":
+                documentID = 3;
+                break;
+            case "دیگر":
+                documentID=4;
+            break;
+            default:
+        }
+
+        //get the subject ID
+        int subjectID = 0;
+        switch (subjectName) {
+            case "کمپیوتر":
+                subjectID = 1;
+                break;
+            case "خیاطی":
+                subjectID = 2;
+            break;
+            default:
+        }
+        
+
+        //get the subject ID
+        int classID = 0;
+        switch (classType) {
+            case "A":
+                classID = 1;
+                break;
+            case "B":
+                classID = 2;
+            break;
+            case "صبح":
+                classID = 3;
+            break;
+            case "بعد از ظهر":
+                classID = 4;
+                break;
+            default:
+        }
+        

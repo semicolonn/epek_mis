@@ -1,0 +1,39 @@
+   protected void loadDataToStudentTable(javax.swing.JTable jt) {
+
+        // check students exam details one by one
+        try {
+
+            String query = "SELECT * FROM epekmis.studentslist_vw";
+            Statement st = con.createStatement();
+
+            ResultSet rs = st.executeQuery(query);
+
+            DefaultTableModel dm = (DefaultTableModel) jt.getModel();
+
+            
+            
+            while (rs.next()) {
+
+                Object obj[] = {
+                    rs.getString("ملاحظات"),
+                    rs.getByte("عکس"),
+                    rs.getString("اسناد"),
+                    rs.getString("صنف"),
+                    rs.getString("مضمون"),
+                    rs.getString("نمبر تذکره"),
+                    rs.getInt("سال تولد"),
+                    rs.getString("ولد"),
+                    rs.getString("اسم"),
+                    rs.getString("کود نمبر")
+
+                };
+                dm.addRow(obj);
+                dm.fireTableDataChanged();
+            }
+
+            //con.close();
+        } catch (SQLException ex) {
+            Logger.getLogger(function.class.getName()).log(Level.SEVERE, null, ex);
+        }
+
+    }

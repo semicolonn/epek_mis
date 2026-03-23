@@ -1,0 +1,7 @@
+to dos
+
+- data refresh in jtable after entry
+- printing mechanism in pdf
+- crud button
+- add teacher class tabs 
+- add login
